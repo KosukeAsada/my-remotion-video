@@ -1,0 +1,10 @@
+node_modules
+.DS_Store
+*.mp4
+out
+.cache
+dist
+build
+.env
+.ipynb_checkpoints
+*.log
